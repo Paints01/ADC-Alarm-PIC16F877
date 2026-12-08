@@ -97,8 +97,5 @@ Some delays in the code (in the LCD driver, the keypad scan and the alarm timing
 
 ## Author
 
-Add your name here.
+Paints01.
 
-## License
-
-Add a license here (MIT is a common choice for student projects).
