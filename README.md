@@ -97,5 +97,5 @@ Some delays in the code (in the LCD driver, the keypad scan and the alarm timing
 
 ## Author
 
-Paints01.
+Mohammed Dkeidek (Paints01)
 
